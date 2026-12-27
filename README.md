@@ -2,7 +2,7 @@
 
 A from-scratch implementation of the Raft consensus algorithm in Go, run on a deterministic virtual clock with fault injection and a safety checker.
 
-**Live demo:** https://gerardrecinto.github.io/raft-lab/ replays traces recorded by this code: a cold-start election, a leader crash and recovery, a minority partition that cannot commit, and a seeded chaos run.
+**Live demo:** https://gerardrecinto.github.io/raft/ replays traces recorded by this code: a cold-start election, a leader crash and recovery, a minority partition that cannot commit, and a seeded chaos run.
 
 A from-scratch Raft implementation.
 
